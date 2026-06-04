@@ -1,0 +1,31 @@
+model_name,MAE,RMSE,MAPE
+base model,423.972,751.810,6.38
+linear regression with elastic net grid search cv,0.069,0.098,20.21
+random forest,0.026,0.058,7.98
+tuned random forest,0.038,0.067,14.95
+XGboost,0.026,0.056,7.79
+tuned XGboost,0.029,0.057,9.91
+ANN,6001.82,6931.03,1602048.80
+ARIMA phoenix,173.004,197.155,2.80
+Base phoenix,3046.742,3104.230,49.33
+ARIMA nyc,685.614,816.957,15.34
+Base nyc,64.458,72.571,1.42
+ARIMA philadelphia,967.137,1081.922,15.66
+Base philadelphia,2749.325,2775.328,44.52
+ARIMA san antonio,284.498,341.283,4.78
+Base san antonio,716.509,871.859,14.22
+ARIMA san diego,513.509,633.584,40.37
+Base san diego,142.917,208.611,11.35
+ARIMA san jose,711.424,826.398,7.32
+Base san jose,224.792,257.843,2.29
+ARIMA seattle,1691.203,1792.943,27.38
+Base seattle,5223.742,5225.113,84.59
+ARIMA houston,390.371,465.241,3.85
+Base houston,930.832,1193.001,9.66
+ARIMA la,903.163,975.507,9.90
+Base la,611.083,759.042,6.63
+ARIMA dallas,2047.637,2496.710,22.38
+Base dallas,965.644,1109.239,9.37
+
+
+
