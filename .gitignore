@@ -1,8 +1,29 @@
+# Environments
 venv/
+.venv/
+env/
 __pycache__/
 *.pyc
 
+# Local debug files/plots
+static/images/*.png
+.ipynb_checkpoints/
+my_dir/
+
+# Huge Model Pickles (Keep off GitHub to avoid LFS limits)
 models/*.pkl
 *.pkl
+*.h5
 
-.ipynb_checkpoints/
+# Raw & Intermediate Datasets (Not needed for running the web app)
+EIA930_*.csv
+texas2018.csv
+texas2019.csv
+texas2020.csv
+concat.csv
+cleaned_*.csv
+*.json
+
+# Documents & reports
+*.docx
+*.pdf

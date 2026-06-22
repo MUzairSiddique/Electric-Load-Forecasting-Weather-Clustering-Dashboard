@@ -1,0 +1,9 @@
+venv/
+.git/
+.gitignore
+__pycache__/
+*.ipynb
+*.docx
+*.zip
+*.log
+static/images/*.png
